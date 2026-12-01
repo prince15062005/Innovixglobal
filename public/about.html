@@ -16,86 +16,133 @@
   <link rel="icon" type="image/svg+xml" href="/images/innovix-logo-full-black.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.6/dist/lenis.min.js"></script>
+  <link rel="stylesheet" href="css/design-system.css">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "INNOVIX GLOBAL",
+    "alternateName": "Innovix Global Architectural Hardware",
+    "url": "https://www.innovixglobal.in",
+    "logo": "https://www.innovixglobal.in/images/innovix-logo-full-black.svg",
+    "description": "Premium architectural hardware manufacturer specializing in luxury main door handles, mortise handles, and designer door hardware.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "\"Matel\", Brahmaniyapara-19, Near govindbag vegetable market, Pedak road",
+      "addressLocality": "Rajkot",
+      "addressRegion": "Gujarat",
+      "postalCode": "360003",
+      "addressCountry": "IN"
+    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+91-91061-84146",
+        "contactType": "sales",
+        "availableLanguage": ["English", "Hindi", "Gujarati"]
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+91-82382-82481",
+        "contactType": "operations",
+        "availableLanguage": ["English", "Hindi", "Gujarati"]
+      }
+    ],
+    "email": "innovixxglobal@gmail.com",
+    "sameAs": [
+      "https://www.facebook.com/innovixglobal",
+      "https://www.instagram.com/innovixglobal",
+      "https://www.linkedin.com/company/innovixglobal",
+      "https://www.youtube.com/@innovixglobal"
+    ]
+  }
+  </script>
   
   <title>About Us | INNOVIX GLOBAL - Architectural Hardware</title>
 </head>
 <body>
-  <div id="toastContainer" class="toast-container"></div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
 
-  <header class="header" id="header">
+  <header class="header" id="header" role="banner">
     <div class="header-container">
       <a href="index.html" class="brand-logo" aria-label="INNOVIX GLOBAL Home">
         <div class="brand-icon">
-            <img src="/images/innovix-logo-full-black.svg" alt="INNOVIX GLOBAL Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            <img src="/images/innovix-logo-full-black.svg" alt="" style="width: 100%; height: 100%; object-fit: contain;">
           </div>
         <div class="brand-info">
           <span class="brand-name">INNOVIX GLOBAL</span>
-          <span class="brand-tagline">THE STRUCTURE OF STYLE</span>
+          <span class="brand-tagline">Architectural hardware</span>
         </div>
       </a>
 
       <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
         <ul class="nav-links">
-          <li><a href="index.html" class="nav-link"><i class="ri-home-4-line"></i> Home</a></li>
-          <li><a href="about.html" class="nav-link active"><i class="ri-building-4-line"></i> About Us</a></li>
-          <li><a href="products.html" class="nav-link"><i class="ri-grid-line"></i> Products</a></li>
-          <li><a href="how-to-clean.html" class="nav-link"><i class="ri-shield-check-line"></i> How to Clean</a></li>
-          <li><a href="contact.html" class="nav-link"><i class="ri-phone-line"></i> Contact</a></li>
+          <li><a href="index.html" class="nav-link"><i class="ri-home-4-line" aria-hidden="true"></i> Home</a></li>
+          <li><a href="about.html" class="nav-link active" aria-current="page"><i class="ri-building-4-line" aria-hidden="true"></i> About</a></li>
+          <li><a href="products.html" class="nav-link"><i class="ri-grid-line" aria-hidden="true"></i> Products</a></li>
+          <li><a href="collections.html" class="nav-link"><i class="ri-collection-line" aria-hidden="true"></i> Collections</a></li>
+          <li><a href="craftsmanship.html" class="nav-link"><i class="ri-tools-line" aria-hidden="true"></i> Craftsmanship</a></li>
+          <li><a href="contact.html" class="nav-link"><i class="ri-phone-line" aria-hidden="true"></i> Contact</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a href="https://wa.me/919106184146" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
-          <i class="ri-whatsapp-line"></i> WhatsApp
+        <a href="https://wa.me/919106184146" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" aria-label="Chat on WhatsApp">
+          <i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp
         </a>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
-          <i class="ri-menu-line"></i>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenuOverlay">
+          <i class="ri-menu-line" aria-hidden="true"></i>
         </button>
       </div>
     </div>
   </header>
 
-  <div class="mobile-menu-overlay" id="mobileMenuOverlay" aria-hidden="true">
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile navigation">
     <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">
-      <i class="ri-close-line"></i>
+      <i class="ri-close-line" aria-hidden="true"></i>
     </button>
     <nav aria-label="Mobile navigation">
       <ul class="mobile-nav-links">
-        <li><a href="index.html" class="mobile-nav-link"><i class="ri-home-4-line"></i> Home</a></li>
-        <li><a href="about.html" class="mobile-nav-link"><i class="ri-building-4-line"></i> About Us</a></li>
-        <li><a href="products.html" class="mobile-nav-link"><i class="ri-grid-line"></i> Products</a></li>
-        <li><a href="how-to-clean.html" class="mobile-nav-link"><i class="ri-shield-check-line"></i> How to Clean</a></li>
-        <li><a href="contact.html" class="mobile-nav-link"><i class="ri-phone-line"></i> Contact</a></li>
+        <li><a href="index.html" class="mobile-nav-link"><i class="ri-home-4-line" aria-hidden="true"></i> Home</a></li>
+        <li><a href="about.html" class="mobile-nav-link"><i class="ri-building-4-line" aria-hidden="true"></i> About</a></li>
+        <li><a href="products.html" class="mobile-nav-link"><i class="ri-grid-line" aria-hidden="true"></i> Products</a></li>
+        <li><a href="collections.html" class="mobile-nav-link"><i class="ri-collection-line" aria-hidden="true"></i> Collections</a></li>
+        <li><a href="craftsmanship.html" class="mobile-nav-link"><i class="ri-tools-line" aria-hidden="true"></i> Craftsmanship</a></li>
+        <li><a href="contact.html" class="mobile-nav-link"><i class="ri-phone-line" aria-hidden="true"></i> Contact</a></li>
       </ul>
       <div class="mobile-contact">
-        <a href="tel:+919106184146" class="mobile-contact-link"><i class="ri-phone-line"></i> +91 91061 84146</a>
-        <a href="tel:+918238282481" class="mobile-contact-link"><i class="ri-phone-line"></i> +91 82382 82481</a>
-        <a href="mailto:innovixxglobal@gmail.com" class="mobile-contact-link"><i class="ri-mail-line"></i> innovixxglobal@gmail.com</a>
+        <a href="tel:+919106184146" class="mobile-contact-link"><i class="ri-phone-line" aria-hidden="true"></i> +91 91061 84146</a>
+        <a href="tel:+918238282481" class="mobile-contact-link"><i class="ri-phone-line" aria-hidden="true"></i> +91 82382 82481</a>
+        <a href="mailto:innovixxglobal@gmail.com" class="mobile-contact-link"><i class="ri-mail-line" aria-hidden="true"></i> innovixxglobal@gmail.com</a>
         <a href="https://wa.me/919106184146" target="_blank" rel="noopener noreferrer" class="mobile-contact-link btn btn-whatsapp" style="text-align: center; justify-content: center;">
-          <i class="ri-whatsapp-line"></i> WhatsApp Us
+          <i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp Us
         </a>
       </div>
     </nav>
   </div>
 
-  <main>
+  <main id="main-content" role="main">
     <!-- Page Header -->
-    <section class="page-header" aria-label="Page header">
+    <section class="page-header" aria-labelledby="pageTitle">
       <div class="page-header-background">
-        <img src="/images/IGPH-211.jpg" alt="">
+        <img src="/images/IGPH-211.jpg" alt="" aria-hidden="true">
       </div>
       <div class="container">
-        <div class="page-header-content reveal">
+        <div class="page-header-content">
           <span class="page-header-eyebrow">ABOUT US</span>
-          <h1 class="page-header-title">The Structure of Style</h1>
+          <h1 id="pageTitle" class="page-header-title">The Structure of Style</h1>
           <div class="page-header-divider"></div>
-          <p class="page-header-description">
-            INNOVIX GLOBAL stands at the forefront of architectural hardware innovation, 
-            creating premium door handles and mortise handles that define luxury living spaces.
-          </p>
+          <p class="page-header-description">INNOVIX GLOBAL stands at the forefront of architectural hardware innovation, creating premium door handles and mortise handles that define luxury living spaces.</p>
         </div>
       </div>
     </section>
@@ -103,17 +150,17 @@
     <!-- Brand Philosophy -->
     <section class="section" aria-labelledby="philosophyTitle">
       <div class="container">
-        <div class="grid grid-2 gap-lg items-center">
-          <div class="reveal">
+        <div class="grid lg:grid-cols-2 gap-12 md:gap-16 items-center">
+          <div class="reveal stagger-children">
             <span class="section-eyebrow">BRAND PHILOSOPHY</span>
-            <h2 id="philosophyTitle" class="section-title gold-divider-left">Our Brand Philosophy</h2>
-            <div style="color: var(--color-neutral); line-height: 1.8;">
-              <p style="margin-bottom: 16px;">
+            <h2 class="section-title gold-divider-left">Our Brand Philosophy</h2>
+            <div class="mt-8 space-y-6 text-silver leading-relaxed">
+              <p>
                 At INNOVIX GLOBAL, we believe that architectural hardware is more than just 
                 functional components—it's the jewelry of architecture. Every handle, every 
                 mortise lock, every finish tells a story of craftsmanship and design excellence.
               </p>
-              <p style="margin-bottom: 16px;">
+              <p>
                 Our journey began with a simple vision: to create architectural hardware that 
                 elevates spaces from ordinary to extraordinary. Today, that vision drives 
                 every product we design, every finish we perfect, and every detail we refine.
@@ -128,9 +175,9 @@
             </div>
           </div>
           
-          <div class="reveal">
-            <div style="aspect-ratio: 4/3; border-radius: var(--radius-xl); overflow: hidden; background: var(--bg-primary);">
-              <img src="/images/IGPH-218.jpg" alt="INNOVIX GLOBAL Manufacturing" style="width: 100%; height: 100%; object-fit: cover;">
+          <div class="relative reveal">
+            <div class="relative aspect-[4/3] rounded-3xl overflow-hidden">
+              <img src="/images/IGPH-218.jpg" alt="INNOVIX GLOBAL Manufacturing" class="w-full h-full object-cover" />
             </div>
           </div>
         </div>
@@ -138,142 +185,141 @@
     </section>
 
     <!-- Core Values -->
-    <section class="section" style="background: var(--bg-secondary);" aria-labelledby="valuesTitle">
+    <section class="section bg-tertiary/30" aria-labelledby="valuesTitle">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal stagger-children">
           <span class="section-eyebrow">CORE VALUES</span>
-          <h2 id="valuesTitle" class="section-title">What Drives Us</h2>
-          <p class="section-subtitle">The principles that guide every decision and every product we create</p>
+          <h2 class="section-title gold-divider-left">What Drives Us</h2>
+          <p class="section-subtitle mt-4">The principles that guide every decision and every product we create</p>
         </div>
 
-        <div class="grid grid-3">
-          <article class="feature-card reveal">
-            <div class="feature-icon"><i class="ri-award-line"></i></div>
-            <h3 class="feature-title">Craftsmanship Excellence</h3>
-            <p class="feature-description">Every piece is meticulously crafted by skilled artisans who understand the nuances of premium architectural hardware.</p>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <article class="card reveal stagger-children">
+            <div class="card-icon">
+              <i class="ri-award-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Craftsmanship Excellence</h3>
+            <p class="card-description">Every piece is meticulously crafted by skilled artisans who understand the nuances of premium architectural hardware.</p>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon"><i class="ri-gem-line"></i></div>
-            <h3 class="feature-title">Premium Materials</h3>
-            <p class="feature-description">We source only the finest brass, stainless steel, and specialized alloys to ensure lasting beauty and durability.</p>
+
+          <article class="card reveal stagger-children">
+            <div class="card-icon">
+              <i class="ri-gem-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Premium Materials</h3>
+            <p class="card-description">We source only the finest brass, stainless steel, and specialized alloys to ensure lasting beauty and durability.</p>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon"><i class="ri-palette-line"></i></div>
-            <h3 class="feature-title">Innovative Design</h3>
-            <p class="feature-description">Our design team continuously pushes boundaries, creating hardware that combines timeless elegance with modern functionality.</p>
+
+          <article class="card reveal stagger-children">
+            <div class="card-icon">
+              <i class="ri-palette-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Innovative Design</h3>
+            <p class="card-description">Our design team continuously pushes boundaries, creating hardware that combines timeless elegance with modern functionality.</p>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon"><i class="ri-shield-check-line"></i></div>
-            <h3 class="feature-title">Quality Assurance</h3>
-            <p class="feature-description">Rigorous quality control at every stage ensures each product meets our exacting standards before it reaches you.</p>
+
+          <article class="card reveal stagger-children">
+            <div class="card-icon">
+              <i class="ri-shield-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Quality Assurance</h3>
+            <p class="card-description">Rigorous quality control at every stage ensures each product meets our exacting standards before it reaches you.</p>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon"><i class="ri-customer-service-2-line"></i></div>
-            <h3 class="feature-title">Customer Centricity</h3>
-            <p class="feature-description">We listen to architects, designers, and homeowners to create solutions that truly enhance living spaces.</p>
+
+          <article class="card reveal stagger-children">
+            <div class="card-icon">
+              <i class="ri-heart-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Customer Centricity</h3>
+            <p class="card-description">We listen to architects, designers, and homeowners to create solutions that truly enhance living spaces.</p>
           </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon"><i class="ri-truck-line"></i></div>
-            <h3 class="feature-title">Reliable Delivery</h3>
-            <p class="feature-description">Pan-India distribution network with secure packaging ensures your products arrive in perfect condition.</p>
+
+          <article class="card reveal stagger-children">
+            <div class="card-icon">
+              <i class="ri-truck-line" aria-hidden="true"></i>
+            </div>
+            <h3 class="card-title">Reliable Delivery</h3>
+            <p class="card-description">Pan-India distribution network with secure packaging ensures your products arrive in perfect condition.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- Specialization -->
-    <section class="section" aria-labelledby="specializationTitle">
+    <section class="section bg-primary" aria-labelledby="specializationTitle">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header reveal stagger-children">
           <span class="section-eyebrow">SPECIALIZATION</span>
-          <h2 id="specializationTitle" class="section-title">Architectural Hardware Expertise</h2>
-          <p class="section-subtitle">Focused mastery in premium door hardware categories</p>
+          <h2 class="section-title gold-divider-left">Architectural Hardware Expertise</h2>
+          <p class="section-subtitle mt-4">Focused mastery in premium door hardware categories</p>
         </div>
 
-        <div class="grid grid-2 gap-lg">
-          <article class="card reveal" style="padding: 40px; position: relative; overflow: hidden;">
-            <div style="position: absolute; top: 0; right: 0; width: 200px; height: 200px; background: rgba(197, 161, 90, 0.05); border-radius: 50%; filter: blur(80px);"></div>
-            <div style="position: relative; z-index: 1;">
-              <div class="feature-icon" style="margin: 0 0 24px;"><i class="ri-door-open-line"></i></div>
-              <h3 style="font-family: var(--font-display); font-size: 1.75rem; margin-bottom: 16px;">Main Door Handles</h3>
-              <p style="color: var(--color-neutral); line-height: 1.8; margin-bottom: 24px;">
-                Our main door handles collection features 19 distinct designs (IGPH-211 through IGPH-337), 
-                each available in multiple premium finishes and sizes ranging from 200mm to 1200mm. 
-                Materials include SS + Brass combinations, Full Brass, SS + Aluminum, and Brass + Wood 
-                for natural warmth.
-              </p>
-              <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; color: var(--color-neutral);">
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> 19 unique designs</li>
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> Multiple finish options</li>
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> Sizes: 200-1200mm</li>
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> Premium material combinations</li>
-              </ul>
+        <div class="grid md:grid-cols-2 gap-8">
+          <article class="card reveal">
+            <div class="card-icon mb-6">
+              <i class="ri-draft-line" aria-hidden="true"></i>
             </div>
+            <h3 class="text-display-sm font-medium text-white mb-4">Main Door Handles</h3>
+            <p class="text-silver leading-relaxed mb-6">
+              Our main door handles collection features 19 distinct designs (IGPH-211 through IGPH-337), 
+              each available in multiple premium finishes and sizes ranging from 200mm to 1200mm. 
+              Materials include SS + Brass combinations, Full Brass, SS + Aluminum, and Brass + Wood 
+              for natural warmth.
+            </p>
+            <ul class="space-y-3 text-silver" role="list">
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>19 unique designs</li>
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>Multiple finish options</li>
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>Sizes: 200-1200mm</li>
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>Premium material combinations</li>
+            </ul>
           </article>
 
-          <article class="card reveal" style="padding: 40px; position: relative; overflow: hidden;">
-            <div style="position: absolute; top: 0; right: 0; width: 200px; height: 200px; background: rgba(197, 161, 90, 0.05); border-radius: 50%; filter: blur(80px);"></div>
-            <div style="position: relative; z-index: 1;">
-              <div class="feature-icon" style="margin: 0 0 24px;"><i class="ri-gem-line"></i></div>
-              <h3 style="font-family: var(--font-display); font-size: 1.75rem; margin-bottom: 16px;">Mortise Handles</h3>
-              <p style="color: var(--color-neutral); line-height: 1.8; margin-bottom: 24px;">
-                Our mortise handles collection features 22 sophisticated designs (IGM-001 through IGM-022), 
-                all crafted from Full Brass with Rose sizing. Finishes include SS, Graphite Black, AB, 
-                Z.Black, and premium PVD coatings in Gold, Rose Gold, and Copper variations.
-              </p>
-              <ul style="list-style: none; display: flex; flex-direction: column; gap: 12px; color: var(--color-neutral);">
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> 22 unique designs</li>
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> Full Brass construction</li>
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> PVD premium finishes</li>
-                <li style="display: flex; align-items: center; gap: 10px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-gold);"></span> Rose size standard</li>
-              </ul>
+          <article class="card reveal">
+            <div class="card-icon mb-6">
+              <i class="ri-tools-line" aria-hidden="true"></i>
             </div>
+            <h3 class="text-display-sm font-medium text-white mb-4">Mortise Handles</h3>
+            <p class="text-silver leading-relaxed mb-6">
+              Our mortise handles collection features 22 sophisticated designs (IGM-001 through IGM-022), 
+              all crafted from Full Brass with Rose sizing. Finishes include SS, Graphite Black, AB, 
+              Z.Black, and premium PVD coatings in Gold, Rose Gold, and Copper variations.
+            </p>
+            <ul class="space-y-3 text-silver" role="list">
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>22 unique designs</li>
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>Full Brass construction</li>
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>PVD premium finishes</li>
+              <li class="flex items-center gap-3"><i class="ri-checkbox-circle-line text-champagne" aria-hidden="true"></i>Rose size standard</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
     <!-- Stats -->
-    <section class="section" style="background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%); position: relative; overflow: hidden;" aria-labelledby="statsTitle">
-      <div style="position: absolute; inset: 0; opacity: 0.03; background-image: url('/images/IGPH-211.jpg'); background-size: cover; background-position: center;"></div>
-      <div class="container" style="position: relative; z-index: 1;">
-        <div class="section-header reveal" style="margin-bottom: 48px;">
-          <h2 id="statsTitle" class="section-title">Our Journey in Numbers</h2>
+    <section class="section bg-gradient-to-r from-black to-charcoal relative overflow-hidden" aria-labelledby="statsTitle">
+      <div class="absolute inset-0 bg-[url('/images/IGPH-211.jpg')] bg-cover bg-center opacity-5" />
+      <div class="container relative">
+        <div class="section-header reveal stagger-children">
+          <h2 class="section-title">Our Journey in Numbers</h2>
         </div>
-        <div class="grid grid-4">
-          <div class="reveal" style="text-align: center;">
-            <div style="font-family: var(--font-display); font-size: 3.5rem; font-weight: 600; color: var(--color-gold); line-height: 1; margin-bottom: 8px;">41+</div>
-            <div style="color: var(--color-neutral-muted); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem;">Product Designs</div>
-          </div>
-          <div class="reveal" style="text-align: center;">
-            <div style="font-family: var(--font-display); font-size: 3.5rem; font-weight: 600; color: var(--color-gold); line-height: 1; margin-bottom: 8px;">2</div>
-            <div style="color: var(--color-neutral-muted); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem;">Core Categories</div>
-          </div>
-          <div class="reveal" style="text-align: center;">
-            <div style="font-family: var(--font-display); font-size: 3.5rem; font-weight: 600; color: var(--color-gold); line-height: 1; margin-bottom: 8px;">100%</div>
-            <div style="color: var(--color-neutral-muted); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem;">Quality Checked</div>
-          </div>
-          <div class="reveal" style="text-align: center;">
-            <div style="font-family: var(--font-display); font-size: 3.5rem; font-weight: 600; color: var(--color-gold); line-height: 1; margin-bottom: 8px;">Pan India</div>
-            <div style="color: var(--color-neutral-muted); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.875rem;">Delivery Network</div>
-          </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div class="text-center reveal"><div class="text-display-lg font-medium text-champagne mb-2">41+</div><div class="text-silver-muted text-sm tracking-widest uppercase">Product Designs</div></div>
+          <div class="text-center reveal"><div class="text-display-lg font-medium text-champagne mb-2">2</div><div class="text-silver-muted text-sm tracking-widest uppercase">Core Categories</div></div>
+          <div class="text-center reveal"><div class="text-display-lg font-medium text-champagne mb-2">100%</div><div class="text-silver-muted text-sm tracking-widest uppercase">Quality Checked</div></div>
+          <div class="text-center reveal"><div class="text-display-lg font-medium text-champagne mb-2">Pan India</div><div class="text-silver-muted text-sm tracking-widest uppercase">Delivery Network</div></div>
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section class="section" style="background: var(--bg-secondary);" aria-labelledby="ctaTitle">
+    <section class="section bg-tertiary/30" aria-labelledby="ctaTitle">
       <div class="container">
-        <div class="reveal" style="text-align: center; max-width: 700px; margin: 0 auto;">
-          <h2 id="ctaTitle" class="section-title">Experience the Difference</h2>
-          <p class="section-subtitle">Explore our complete collection of premium architectural hardware</p>
-          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">
-            <a href="products.html" class="btn btn-primary btn-lg">
-              View Catalogue
-            </a>
-            <a href="contact.html" class="btn btn-secondary btn-lg">
-              Get in Touch
-            </a>
+        <div class="max-w-3xl mx-auto text-center reveal stagger-children">
+          <h2 class="section-title">Experience the Difference</h2>
+          <p class="section-subtitle mt-4">Explore our complete collection of premium architectural hardware</p>
+          <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="products.html" class="btn btn-primary btn-lg">View Catalogue</a>
+            <a href="contact.html" class="btn btn-secondary btn-lg">Get in Touch</a>
           </div>
         </div>
       </div>
@@ -282,11 +328,11 @@
 
   <div class="floating-whatsapp" aria-label="Quick WhatsApp contacts">
     <a href="https://wa.me/919106184146" target="_blank" rel="noopener noreferrer" class="wa-btn" aria-label="Chat with Dholariya Sneh">
-      <i class="ri-whatsapp-line"></i>
+      <i class="ri-whatsapp-line" aria-hidden="true"></i>
       <span class="wa-tooltip">Chat with Dholariya Sneh</span>
     </a>
     <a href="https://wa.me/918238282481" target="_blank" rel="noopener noreferrer" class="wa-btn" style="background: #128c7e;" aria-label="Chat with Ramani Prem">
-      <i class="ri-whatsapp-line"></i>
+      <i class="ri-whatsapp-line" aria-hidden="true"></i>
       <span class="wa-tooltip">Chat with Ramani Prem</span>
     </a>
   </div>
@@ -297,46 +343,90 @@
         <div>
           <a href="index.html" class="brand-logo footer-brand" aria-label="INNOVIX GLOBAL Home">
             <div class="brand-icon">
-            <img src="/images/innovix-logo-full-black.svg" alt="INNOVIX GLOBAL Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            <img src="/images/innovix-logo-full-black.svg" alt="" style="width: 100%; height: 100%; object-fit: contain;">
           </div>
             <div class="brand-info">
               <span class="brand-name" style="color: var(--color-white);">INNOVIX GLOBAL</span>
-              <span class="brand-tagline">THE STRUCTURE OF STYLE</span>
+              <span class="brand-tagline">Architectural hardware</span>
             </div>
           </a>
-          <p class="footer-description">Premium architectural hardware crafted with precision and elegance.</p>
+          <p class="footer-description">
+            Premium architectural hardware crafted with precision and elegance. 
+            Transforming spaces with luxury door handles and mortise handles.
+          </p>
+          <div style="display: flex; gap: 16px; margin-top: 24px;">
+            <a href="#" class="share-btn" aria-label="Facebook"><i class="ri-facebook-fill" aria-hidden="true"></i></a>
+            <a href="#" class="share-btn" aria-label="Instagram"><i class="ri-instagram-fill" aria-hidden="true"></i></a>
+            <a href="#" class="share-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill" aria-hidden="true"></i></a>
+            <a href="#" class="share-btn" aria-label="YouTube"><i class="ri-youtube-fill" aria-hidden="true"></i></a>
+          </div>
         </div>
+
         <div>
           <h4 class="footer-title">Quick Links</h4>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
             <li><a href="products.html">Products</a></li>
-            <li><a href="how-to-clean.html">How to Clean</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="craftsmanship.html">Craftsmanship</a></li>
+            <li><a href="how-to-clean.html">Care Guide</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
+
         <div>
           <h4 class="footer-title">Products</h4>
           <ul class="footer-links">
             <li><a href="products.html?category=pull">Main Door Handles</a></li>
             <li><a href="products.html?category=mortise">Mortise Handles</a></li>
+            <li><a href="products.html#finishes">Finishes Guide</a></li>
+            <li><a href="products.html#sizes">Size Guide</a></li>
           </ul>
         </div>
+
         <div>
           <h4 class="footer-title">Contact Us</h4>
           <address style="font-style: normal;">
-            <p style="color: var(--color-neutral-muted); font-size: 0.9375rem; line-height: 1.8; margin-bottom: 16px;">"Matel", Brahmaniyapara-19, Near govindbag vegetable market, Pedak road, Rajkot-360003, Gujarat, India</p>
-            <p style="color: var(--color-neutral-muted); font-size: 0.9375rem; margin-bottom: 8px;"><i class="ri-mail-line" style="color: var(--color-gold);"></i> innovixxglobal@gmail.com</p>
-            <p style="color: var(--color-neutral-muted); font-size: 0.9375rem; margin-bottom: 8px;"><i class="ri-phone-line" style="color: var(--color-gold);"></i> +91 91061 84146</p>
-            <p style="color: var(--color-neutral-muted); font-size: 0.9375rem; margin-bottom: 8px;"><i class="ri-phone-line" style="color: var(--color-gold);"></i> +91 82382 82481</p>
+            <p style="color: var(--color-silver-muted); font-size: 0.9375rem; line-height: 1.8; margin-bottom: 16px;">
+              "Matel", Brahmaniyapara-19, Near govindbag vegetable market, Pedak road, Rajkot-360003, Gujarat, India
+            </p>
+            <p style="color: var(--color-silver-muted); font-size: 0.9375rem; margin-bottom: 8px;">
+              <i class="ri-mail-line" style="color: var(--color-champagne);"></i> innovixxglobal@gmail.com
+            </p>
+            <p style="color: var(--color-silver-muted); font-size: 0.9375rem; margin-bottom: 8px;">
+              <i class="ri-phone-line" style="color: var(--color-champagne);"></i> +91 91061 84146
+            </p>
+            <p style="color: var(--color-silver-muted); font-size: 0.9375rem; margin-bottom: 8px;">
+              <i class="ri-phone-line" style="color: var(--color-champagne);"></i> +91 82382 82481
+            </p>
+            <a href="https://wa.me/919106184146" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 8px; color: var(--color-champagne); font-weight: 500; margin-top: 8px;">
+              <i class="ri-whatsapp-line" aria-hidden="true"></i> WhatsApp Us
+            </a>
           </address>
         </div>
       </div>
-      <div class="footer-bottom"><p>&copy; 2026 INNOVIX GLOBAL. All rights reserved. Architectural Hardware.</p></div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 INNOVIX GLOBAL. All rights reserved. Architectural Hardware.</p>
+      </div>
     </div>
   </footer>
 
+  <div class="floating-whatsapp" aria-label="Quick WhatsApp contacts">
+    <a href="https://wa.me/919106184146" target="_blank" rel="noopener noreferrer" class="wa-btn" aria-label="Chat with Dholariya Sneh">
+      <i class="ri-whatsapp-line" aria-hidden="true"></i>
+      <span class="wa-tooltip">Chat with Dholariya Sneh</span>
+    </a>
+    <a href="https://wa.me/918238282481" target="_blank" rel="noopener noreferrer" class="wa-btn" style="background: #128c7e;" aria-label="Chat with Ramani Prem">
+      <i class="ri-whatsapp-line" aria-hidden="true"></i>
+      <span class="wa-tooltip">Chat with Ramani Prem</span>
+    </a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.6/dist/lenis.min.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

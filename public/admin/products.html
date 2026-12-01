@@ -4,11 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products Management | INNOVIX GLOBAL Admin</title>
-  <link rel="icon" type="image/svg+xml" href="../images/innovix-logo-full-black.svg">
+  <link rel="icon" type="image/svg+xml" href="../images/innovix-logo-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -17,24 +19,29 @@
       <div class="admin-sidebar-header">
         <a href="dashboard.html" class="admin-brand">
           <div class="admin-brand-icon">
-            <img src="../images/innovix-logo-full-black.svg" alt="INNOVIX GLOBAL Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 13V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10"/>
+              <path d="M18 3a2 2 0 0 1 2 2v10"/>
+              <path d="M3 9h18"/>
+              <path d="M9 21V15"/>
+            </svg>
           </div>
           <span class="admin-brand-name">INNOVIX GLOBAL</span>
         </a>
       </div>
       <nav class="admin-nav" aria-label="Admin navigation">
-        <a href="dashboard.html" class="admin-nav-item"><i class="ri-dashboard-line"></i> Dashboard</a>
-        <a href="products.html" class="admin-nav-item active"><i class="ri-grid-line"></i> Products</a>
-        <a href="categories.html" class="admin-nav-item"><i class="ri-folder-line"></i> Categories</a>
-        <a href="enquiries.html" class="admin-nav-item"><i class="ri-message-3-line"></i> Enquiries</a>
-        <a href="settings.html" class="admin-nav-item"><i class="ri-settings-3-line"></i> Settings</a>
+        <a href="dashboard.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> Dashboard</a>
+        <a href="products.html" class="admin-nav-item active"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10"/><path d="M18 3a2 2 0 0 1 2 2v10"/><path d="M3 9h18"/><path d="M9 21V15"/></svg> Products</a>
+        <a href="categories.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path><circle cx="12" cy="7" r="4"></circle></svg> Categories</a>
+        <a href="enquiries.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg> Enquiries</a>
+        <a href="settings.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-1.82.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0M12 10a2 2 0 110 4 2 2 0 010-4z"></path></svg> Settings</a>
       </nav>
       <div class="admin-sidebar-footer">
         <div class="admin-user">
-          <div class="admin-user-avatar"><span id="adminInitials">SA</span></div>
+          <div class="admin-user-avatar"><span>SA</span></div>
           <div class="admin-user-info">
-            <div class="admin-user-name" id="adminName">Super Admin</div>
-            <div class="admin-user-role" id="adminRole">Super Admin</div>
+            <div class="admin-user-name">Super Admin</div>
+            <div class="admin-user-role">Super Admin</div>
           </div>
         </div>
       </div>
@@ -45,25 +52,24 @@
     <main class="admin-main">
       <header class="admin-header">
         <div style="display: flex; align-items: center; gap: 16px;">
-          <button class="mobile-menu-btn" id="sidebarToggle" aria-label="Toggle sidebar" style="display: none;"><i class="ri-menu-line"></i></button>
+          <button class="mobile-menu-btn" id="sidebarToggle" aria-label="Toggle sidebar" style="display: none;"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
           <h1 class="admin-header-title">Products Management</h1>
         </div>
         <div class="admin-header-actions">
-          <button class="btn btn-primary" id="addProductBtn"><i class="ri-add-line"></i> Add Product</button>
+          <button class="btn-primary" id="addProductBtn"><svg class="w-5 h-5 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"></path></svg> Add Product</button>
         </div>
       </header>
 
       <div class="admin-content">
         <div class="admin-page-header">
           <h1 class="admin-page-title">Products</h1>
-          <div style="color: var(--color-neutral-muted);">Manage your product catalog</div>
+          <p style="color: var(--color-neutral-muted);">Manage your product catalog</p>
         </div>
 
-        <!-- Search & Filter -->
         <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 24px; align-items: center;">
           <div style="flex: 1; min-width: 280px; position: relative;">
-            <i class="ri-search-line" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--color-neutral-muted);"></i>
-            <input type="text" id="searchProducts" class="form-input" placeholder="Search products..." style="padding-left: 48px;">
+            <svg class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-warm-ivory/30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="M21 21l-4.35-4.35"></path></svg>
+            <input type="text" id="searchProducts" class="input-field" placeholder="Search products..." style="padding-left: 48px;">
           </div>
           <select id="filterCategory" class="form-select" style="width: auto; min-width: 200px;">
             <option value="">All Categories</option>
@@ -77,7 +83,6 @@
           </select>
         </div>
 
-        <!-- Products Table -->
         <div class="admin-table-container">
           <table class="admin-table">
             <thead>
@@ -96,7 +101,6 @@
           </table>
         </div>
 
-        <!-- Pagination -->
         <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 24px; flex-wrap: wrap; gap: 16px;">
           <div style="color: var(--color-neutral-muted);" id="paginationInfo">Showing 0 of 0 products</div>
           <div style="display: flex; gap: 8px;" id="paginationControls"></div>
@@ -110,32 +114,32 @@
     <div class="modal" style="max-width: 900px;">
       <div class="modal-header">
         <h2 class="modal-title" id="productModalTitle">Add Product</h2>
-        <button class="modal-close" id="productModalClose" aria-label="Close modal"><i class="ri-close-line"></i></button>
+        <button class="modal-close" id="productModalClose" aria-label="Close modal"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
       </div>
       <form class="modal-body" id="productForm">
         <input type="hidden" name="id" id="productId">
         
         <div class="form-row">
           <div class="form-group">
-            <label for="productCode" class="form-label">Product Code <span style="color: var(--color-gold);">*</span></label>
-            <input type="text" id="productCode" name="productCode" class="form-input" placeholder="e.g., IGPH-211" required>
+            <label for="productCode" class="input-label">Product Code <span style="color: var(--color-gold);">*</span></label>
+            <input type="text" id="productCode" name="productCode" class="input-field" placeholder="e.g., IGPH-211" required>
           </div>
           <div class="form-group">
-            <label for="productName" class="form-label">Product Name <span style="color: var(--color-gold);">*</span></label>
-            <input type="text" id="productName" name="name" class="form-input" placeholder="e.g., Aura Lattice Imperial Pull Handle" required>
+            <label for="productName" class="input-label">Product Name <span style="color: var(--color-gold);">*</span></label>
+            <input type="text" id="productName" name="name" class="input-field" placeholder="e.g., Aura Lattice Imperial Pull Handle" required>
           </div>
         </div>
         
         <div class="form-row">
           <div class="form-group">
-            <label for="productCategory" class="form-label">Category <span style="color: var(--color-gold);">*</span></label>
+            <label for="productCategory" class="input-label">Category <span style="color: var(--color-gold);">*</span></label>
             <select id="productCategory" name="category" class="form-select" required>
               <option value="pull">Main Door Handles</option>
               <option value="mortise">Mortise Handles</option>
             </select>
           </div>
           <div class="form-group">
-            <label for="productStatus" class="form-label">Status</label>
+            <label for="productStatus" class="input-label">Status</label>
             <select id="productStatus" name="status" class="form-select">
               <option value="published">Published</option>
               <option value="draft">Draft</option>
@@ -144,17 +148,17 @@
         </div>
 
         <div class="form-group">
-          <label for="productDescription" class="form-label">Description</label>
-          <textarea id="productDescription" name="description" class="form-textarea" placeholder="Product description..." rows="3"></textarea>
+          <label for="productDescription" class="input-label">Description</label>
+          <textarea id="productDescription" name="description" class="textarea-field" placeholder="Product description..." rows="3"></textarea>
         </div>
 
         <div class="form-row">
           <div class="form-group">
-            <label for="productMaterial" class="form-label">Material <span style="color: var(--color-gold);">*</span></label>
-            <input type="text" id="productMaterial" name="material" class="form-input" placeholder="e.g., SS + Brass" required>
+            <label for="productMaterial" class="input-label">Material <span style="color: var(--color-gold);">*</span></label>
+            <input type="text" id="productMaterial" name="material" class="input-field" placeholder="e.g., SS + Brass" required>
           </div>
           <div class="form-group">
-            <label for="productFeatured" class="form-label">Featured</label>
+            <label for="productFeatured" class="input-label">Featured</label>
             <div style="display: flex; align-items: center; gap: 8px;">
               <input type="checkbox" id="productFeatured" name="featured" value="true" style="width: 20px; height: 20px; accent-color: var(--color-gold);">
               <label for="productFeatured" style="font-weight: 500; cursor: pointer;">Mark as featured</label>
@@ -163,23 +167,23 @@
         </div>
 
         <div class="form-group">
-          <label class="form-label">Finishes (one per line) <span style="color: var(--color-gold);">*</span></label>
-          <textarea id="productFinishes" name="finishes" class="form-textarea" placeholder="Black/R.Gold&#10;AB/Gold&#10;R.Gold/TT" rows="4" required></textarea>
+          <label class="input-label">Finishes (one per line) <span style="color: var(--color-gold);">*</span></label>
+          <textarea id="productFinishes" name="finishes" class="textarea-field" placeholder="Black/R.Gold&#10;AB/Gold&#10;R.Gold/TT" rows="4" required></textarea>
         </div>
 
         <div class="form-group">
-          <label class="form-label">Sizes (one per line) <span style="color: var(--color-gold);">*</span></label>
-          <textarea id="productSizes" name="sizes" class="form-textarea" placeholder="300mm&#10;450mm&#10;600mm" rows="4" required></textarea>
+          <label class="input-label">Sizes (one per line) <span style="color: var(--color-gold);">*</span></label>
+          <textarea id="productSizes" name="sizes" class="textarea-field" placeholder="300mm&#10;450mm&#10;600mm" rows="4" required></textarea>
         </div>
 
         <div class="form-group">
-          <label for="productImage" class="form-label">Main Image URL</label>
-          <input type="url" id="productImage" name="image" class="form-input" placeholder="/images/IGPH-211.jpg">
+          <label for="productImage" class="input-label">Main Image URL</label>
+          <input type="url" id="productImage" name="image" class="input-field" placeholder="/images/IGPH-211.jpg">
         </div>
 
         <div class="modal-footer">
-          <button type="button" class="btn btn-secondary" id="productModalCancel">Cancel</button>
-          <button type="submit" class="btn btn-primary" id="productModalSubmit">Save Product</button>
+          <button type="button" class="btn-secondary" id="productModalCancel">Cancel</button>
+          <button type="submit" class="btn-primary" id="productModalSubmit">Save Product</button>
         </div>
       </form>
     </div>
@@ -189,14 +193,14 @@
     <div class="modal" style="max-width: 480px;">
       <div class="modal-header">
         <h2 class="modal-title" id="deleteModalTitle">Delete Product</h2>
-        <button class="modal-close" id="deleteModalClose" aria-label="Close modal"><i class="ri-close-line"></i></button>
+        <button class="modal-close" id="deleteModalClose" aria-label="Close modal"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
       </div>
       <div class="modal-body">
         <p style="color: var(--color-neutral);">Are you sure you want to delete <strong id="deleteProductName"></strong>? This action cannot be undone.</p>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" id="deleteModalCancel">Cancel</button>
-        <button type="button" class="btn btn-danger" id="deleteModalConfirm">Delete</button>
+        <button type="button" class="btn-secondary" id="deleteModalCancel">Cancel</button>
+        <button type="button" class="btn-danger" id="deleteModalConfirm">Delete</button>
       </div>
     </div>
   </div>
@@ -219,18 +223,12 @@
     }
 
     function checkScreenSize() {
-      if (window.innerWidth < 992) {
-        sidebarToggle.style.display = 'flex';
-      } else {
-        sidebarToggle.style.display = 'none';
-        adminSidebar.classList.remove('open');
-        sidebarOverlay.classList.remove('active');
-      }
+      if (window.innerWidth < 992) sidebarToggle.style.display = 'flex';
+      else { sidebarToggle.style.display = 'none'; adminSidebar.classList.remove('open'); sidebarOverlay.classList.remove('active'); }
     }
     window.addEventListener('resize', checkScreenSize);
     checkScreenSize();
 
-    // State
     let allProducts = [];
     let currentPage = 1;
     const productsPerPage = 20;
@@ -243,24 +241,17 @@
       return payload;
     }
 
-    // Toast notifications
     function showToast(message, type = 'info') {
       const container = document.getElementById('toastContainer') || createToastContainer();
       const toast = document.createElement('div');
       toast.className = `toast ${type}`;
-      const icons = {
-        success: '<i class="ri-checkbox-circle-line toast-icon"></i>',
-        error: '<i class="ri-error-warning-line toast-icon"></i>',
-        warning: '<i class="ri-alert-line toast-icon"></i>',
-        info: '<i class="ri-information-line toast-icon"></i>'
-      };
-      toast.innerHTML = `${icons[type] || icons.info}<span class="toast-message">${message}</span><button class="toast-close" onclick="this.parentElement.remove()"><i class="ri-close-line"></i></button>`;
+      const icons = { success: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>', error: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="21" y1="9" x2="15" y2="15"></line></svg>', warning: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L22.14 3.86a2 2 0 0 0-1.71-3H3.86a2 2 0 0 0-1.71-3z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>', info: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="12"></line></svg>' };
+      toast.innerHTML = `${icons[type] || icons.info}<span class="toast-message">${message}</span><button class="toast-close" onclick="this.parentElement.remove()"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>`;
       container.appendChild(toast);
       setTimeout(() => { toast.style.animation = 'slideInRight 0.3s ease-out reverse'; setTimeout(() => toast.remove(), 300); }, 5000);
     }
     function createToastContainer() { const c = document.createElement('div'); c.id = 'toastContainer'; c.className = 'toast-container'; document.body.appendChild(c); return c; }
 
-    // Load products
     async function loadProducts() {
       try {
         const params = new URLSearchParams();
@@ -284,10 +275,7 @@
     function getStatusClass(status) {
       return status === 'published' ? 'status-published' : 'status-draft';
     }
-
-    function getStatusLabel(status) {
-      return status === 'published' ? 'Published' : 'Draft';
-    }
+    function getStatusLabel(status) { return status === 'published' ? 'Published' : 'Draft'; }
 
     function renderProducts() {
       const tbody = document.getElementById('productsTableBody');
@@ -303,20 +291,19 @@
             <td><img src="${p.image || '/images/placeholder.jpg'}" alt="${p.name}" class="product-image" style="width: 50px; height: 50px; object-fit: cover; border-radius: var(--radius-sm);"></td>
             <td style="font-weight: 600; font-family: var(--font-display);">${p.productCode || p.id}</td>
             <td>${p.name}</td>
-            <td><span class="badge badge-primary">${p.category === 'pull' ? 'Main Door' : 'Mortise'}</span></td>
+            <td><span class="badge badge-gold">${p.category === 'pull' ? 'Main Door' : 'Mortise'}</span></td>
             <td>${p.material}</td>
             <td style="max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">${(p.finishes || []).join(', ')}</td>
             <td><span class="status-badge ${getStatusClass(p.status)}">${getStatusLabel(p.status)}</span></td>
             <td>
               <div class="admin-actions">
-                <button class="admin-action-btn" data-id="${p.id}" data-action="edit" aria-label="Edit"><i class="ri-edit-line"></i></button>
-                <button class="admin-action-btn delete" data-id="${p.id}" data-action="delete" aria-label="Delete"><i class="ri-delete-bin-line"></i></button>
+                <button class="admin-action-btn" data-id="${p.id}" data-action="edit" aria-label="Edit"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5a2.121 2.121 0 0 1 3-3L22 9"></path></svg></button>
+                <button class="admin-action-btn delete" data-id="${p.id}" data-action="delete" aria-label="Delete"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
               </div>
             </td>
           </tr>
         `).join('');
 
-        // Action buttons
         tbody.querySelectorAll('.admin-action-btn').forEach(btn => {
           btn.addEventListener('click', () => {
             const id = btn.dataset.id;
@@ -334,15 +321,10 @@
       
       info.textContent = `Showing ${Math.min(start + 1, allProducts.length)}–${Math.min(end, allProducts.length)} of ${allProducts.length} products`;
       
-      if (totalPages <= 1) {
-        controls.innerHTML = '';
-        return;
-      }
+      if (totalPages <= 1) { controls.innerHTML = ''; return; }
 
       let paginationHtml = '';
-      if (currentPage > 1) {
-        paginationHtml += `<button class="btn btn-secondary btn-sm" data-page="${currentPage - 1}"><i class="ri-arrow-left-line"></i></button>`;
-      }
+      if (currentPage > 1) paginationHtml += `<button class="btn btn-secondary btn-sm" data-page="${currentPage - 1}"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"></path></svg></button>`;
       
       const startPage = Math.max(1, currentPage - 2);
       const endPage = Math.min(totalPages, currentPage + 2);
@@ -351,9 +333,7 @@
         paginationHtml += `<button class="btn ${i === currentPage ? 'btn-primary' : 'btn-secondary'} btn-sm" data-page="${i}" ${i === currentPage ? 'aria-current="page"' : ''}>${i}</button>`;
       }
       
-      if (currentPage < totalPages) {
-        paginationHtml += `<button class="btn btn-secondary btn-sm" data-page="${currentPage + 1}"><i class="ri-arrow-right-line"></i></button>`;
-      }
+      if (currentPage < totalPages) paginationHtml += `<button class="btn btn-secondary btn-sm" data-page="${currentPage + 1}"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"></path></svg></button>`;
       
       controls.innerHTML = paginationHtml;
       controls.querySelectorAll('[data-page]').forEach(btn => {
@@ -413,7 +393,7 @@
       const submitBtn = document.getElementById('productModalSubmit');
       const originalText = submitBtn.innerHTML;
       submitBtn.disabled = true;
-      submitBtn.innerHTML = '<i class="ri-loader-4-line" style="animation: spin 1s linear infinite;"></i> Saving...';
+      submitBtn.innerHTML = '<svg class="w-5 h-5 mr-2 animate-spin" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg> Saving...';
 
       const id = document.getElementById('productId').value;
       const isEdit = !!id;
@@ -485,7 +465,7 @@
       const btn = document.getElementById('deleteModalConfirm');
       const originalText = btn.innerHTML;
       btn.disabled = true;
-      btn.innerHTML = '<i class="ri-loader-4-line" style="animation: spin 1s linear infinite;"></i> Deleting...';
+      btn.innerHTML = '<svg class="w-5 h-5 mr-2 animate-spin" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg> Deleting...';
       
       try {
         await fetchJSON(`/api/admin/products/${deleteProductId}`, { method: 'DELETE' });
@@ -515,7 +495,7 @@
 
     // Logout
     document.getElementById('logoutBtn').addEventListener('click', async () => {
-      await fetch('/admin/logout', { method: 'POST' });
+      await fetch('/admin/logout', { method: 'POST', credentials: 'include' });
       window.location.href = '/admin/login';
     });
 

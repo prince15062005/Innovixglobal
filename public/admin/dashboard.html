@@ -5,11 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Website management dashboard for INNOVIX GLOBAL.">
   <title>Admin Dashboard | INNOVIX GLOBAL</title>
-  <link rel="icon" type="image/svg+xml" href="../images/innovix-logo-full-black.svg">
+  <link rel="icon" type="image/svg+xml" href="../images/innovix-logo-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -19,82 +21,86 @@
       <div class="admin-sidebar-header">
         <a href="dashboard.html" class="admin-brand">
           <div class="admin-brand-icon">
-            <img src="../images/innovix-logo-full-black.svg" alt="INNOVIX GLOBAL Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 13V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10"/>
+              <path d="M18 3a2 2 0 0 1 2 2v10"/>
+              <path d="M3 9h18"/>
+              <path d="M9 21V15"/>
+            </svg>
           </div>
           <span class="admin-brand-name">INNOVIX GLOBAL</span>
         </a>
       </div>
+
       <nav class="admin-nav" aria-label="Admin navigation">
-        <a href="dashboard.html" class="admin-nav-item active"><i class="ri-dashboard-line"></i> Dashboard</a>
-        <a href="products.html" class="admin-nav-item"><i class="ri-grid-line"></i> Products</a>
-        <a href="categories.html" class="admin-nav-item"><i class="ri-folder-line"></i> Categories</a>
-        <a href="enquiries.html" class="admin-nav-item"><i class="ri-message-3-line"></i> Enquiries</a>
-        <a href="settings.html" class="admin-nav-item"><i class="ri-settings-3-line"></i> Settings</a>
+        <a href="dashboard.html" class="admin-nav-item active"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> Dashboard</a>
+        <a href="products.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10"/><path d="M18 3a2 2 0 0 1 2 2v10"/><path d="M3 9h18"/><path d="M9 21V15"/></svg> Products</a>
+        <a href="categories.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path><circle cx="12" cy="7" r="4"></circle></svg> Categories</a>
+        <a href="enquiries.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg> Enquiries</a>
+        <a href="settings.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83l-.06.06a1.65 1.65 0 01-1.82.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 01-1.82-.33l-.06-.06a2 2 0 010-2.83l.06-.06a1.65 1.65 0 011.82-.33l.06-.06a2 2 0 012.83 0M12 10a2 2 0 110 4 2 2 0 010-4z"></path></svg> Settings</a>
       </nav>
+
       <div class="admin-sidebar-footer">
         <div class="admin-user">
           <div class="admin-user-avatar">
-            <span id="adminInitials">SA</span>
+            <span>SA</span>
           </div>
           <div class="admin-user-info">
-            <div class="admin-user-name" id="adminName">Super Admin</div>
-            <div class="admin-user-role" id="adminRole">Super Admin</div>
+            <div class="admin-user-name">Super Admin</div>
+            <div class="admin-user-role">Super Admin</div>
           </div>
         </div>
       </div>
     </aside>
 
-    <!-- Mobile Sidebar Overlay -->
     <div class="mobile-menu-overlay" id="sidebarOverlay" aria-hidden="true"></div>
 
-    <!-- Main Content -->
     <main class="admin-main">
       <header class="admin-header">
-        <div style="display: flex; align-items: center; gap: 16px;">
+        <div class="flex items-center gap-4">
           <button class="mobile-menu-btn" id="sidebarToggle" aria-label="Toggle sidebar" style="display: none;">
-            <i class="ri-menu-line"></i>
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
           </button>
           <h1 class="admin-header-title">Dashboard</h1>
         </div>
         <div class="admin-header-actions">
-          <a href="../index.html" target="_blank" class="btn btn-ghost" style="padding: 10px 16px;">
-            <i class="ri-external-link-line"></i> View Site
+          <a href="../index.html" target="_blank" class="btn-ghost text-sm">
+            <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="21" y1="3" x2="21" y2="9"></line></svg>
+            View Site
           </a>
-          <button id="logoutBtn" class="btn btn-secondary">
-            <i class="ri-logout-box-line"></i> Logout
+          <button id="logoutBtn" class="btn-secondary">
+            <svg class="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+            Logout
           </button>
         </div>
       </header>
 
       <div class="admin-content">
         <div class="admin-page-header">
-          <h1 class="admin-page-title">Dashboard Overview</h1>
-          <div style="color: var(--color-neutral-muted);">Welcome back! Here's what's happening with your website.</div>
+          <h1 class="admin-page-title">Dashboard</h1>
+          <p class="text-warm-ivory/50">Welcome back! Here's what's happening with your website.</p>
         </div>
 
-        <!-- Stats Grid -->
         <div class="admin-stats-grid" id="statsGrid"></div>
 
-        <!-- Recent Enquiries -->
         <section class="admin-panel">
-          <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; margin-bottom: 24px;">
+          <div class="flex items-center justify-between flex-wrap gap-4 mb-6 p-6 border-b border-champagne-gold/10">
             <div>
-              <h2 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 4px;">Recent Enquiries</h2>
-              <p style="color: var(--color-neutral-muted);">Review and update the latest contact and quote requests.</p>
+              <h2 class="font-display text-xl font-medium text-white">Recent Enquiries</h2>
+              <p class="text-warm-ivory/50 text-sm mt-1">Review and update the latest contact and quote requests.</p>
             </div>
-            <a href="enquiries.html" class="btn btn-secondary">View All</a>
+            <a href="enquiries.html" class="btn-secondary">View All</a>
           </div>
-          <div style="overflow-x: auto;">
+          <div class="overflow-x-auto">
             <table class="admin-table">
               <thead>
-                <tr>
-                  <th>Name</th>
-                  <th>Subject</th>
-                  <th>Email</th>
-                  <th>Phone</th>
-                  <th>Status</th>
-                  <th>Date</th>
-                  <th>Actions</th>
+                <tr class="border-b border-champagne-gold/10">
+                  <th class="px-6 py-4 text-left text-xs font-medium text-warm-ivory/50 uppercase tracking-wider">Name</th>
+                  <th class="px-6 py-4 text-left text-xs font-medium text-warm-ivory/50 uppercase tracking-wider">Subject</th>
+                  <th class="px-6 py-4 text-left text-xs font-medium text-warm-ivory/50 uppercase tracking-wider">Email</th>
+                  <th class="px-6 py-4 text-left text-xs font-medium text-warm-ivory/50 uppercase tracking-wider">Status</th>
+                  <th class="px-6 py-4 text-left text-xs font-medium text-warm-ivory/50 uppercase tracking-wider">Date</th>
+                  <th class="px-6 py-4 text-left text-xs font-medium text-warm-ivory/50 uppercase tracking-wider">Actions</th>
                 </tr>
               </thead>
               <tbody id="inquiriesTable"></tbody>
@@ -105,6 +111,8 @@
     </main>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script>
     // Mobile sidebar toggle
     const sidebarToggle = document.getElementById('sidebarToggle');
@@ -116,19 +124,17 @@
         adminSidebar.classList.toggle('open');
         sidebarOverlay.classList.toggle('active');
       });
-      
       sidebarOverlay.addEventListener('click', () => {
         adminSidebar.classList.remove('open');
         sidebarOverlay.classList.remove('active');
       });
     }
 
-    // Show mobile toggle on small screens
     function checkScreenSize() {
       if (window.innerWidth < 992) {
-        sidebarToggle.style.display = 'flex';
+        document.getElementById('sidebarToggle').style.display = 'flex';
       } else {
-        sidebarToggle.style.display = 'none';
+        document.getElementById('sidebarToggle').style.display = 'none';
         adminSidebar.classList.remove('open');
         sidebarOverlay.classList.remove('active');
       }
@@ -201,18 +207,17 @@
     function renderInquiries(items) {
       const tbody = document.getElementById('inquiriesTable');
       if (!items.length) {
-        tbody.innerHTML = '<tr><td colspan="7" style="text-align: center; padding: 40px; color: var(--color-neutral-muted);">No enquiries found.</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 40px; color: var(--color-neutral-muted);">No enquiries found.</td></tr>';
         return;
       }
 
-      tbody.innerHTML = items.slice(0, 10).map((item) => `
+      tbody.innerHTML = items.slice(0, 5).map((item) => `
         <tr>
           <td style="font-weight: 500;">${item.name}</td>
           <td>${item.subject || 'General enquiry'}</td>
           <td>${item.email}</td>
-          <td>${item.phone || '-'}</td>
           <td>
-            <select data-id="${item.id}" class="form-select" style="width: auto; padding: 8px 32px 8px 12px; font-size: 0.8125rem;">
+            <select data-id="${item.id}" class="form-select" style="width: auto; padding: 6px 28px 6px 10px; font-size: 0.8125rem;">
               <option value="new" ${item.status === 'new' ? 'selected' : ''}>New</option>
               <option value="pending" ${item.status === 'pending' ? 'selected' : ''}>Pending</option>
               <option value="contacted" ${item.status === 'contacted' ? 'selected' : ''}>Contacted</option>
@@ -222,14 +227,13 @@
           <td style="color: var(--color-neutral-muted); font-size: 0.875rem;">${formatDate(item.createdAt)}</td>
           <td>
             <div class="admin-actions">
-              <button class="admin-action-btn" data-id="${item.id}" data-action="view" aria-label="View details"><i class="ri-eye-line"></i></button>
-              <button class="admin-action-btn delete" data-id="${item.id}" data-action="delete" aria-label="Delete"><i class="ri-delete-bin-line"></i></button>
+              <button class="admin-action-btn" data-id="${item.id}" data-action="view" aria-label="View"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+              <button class="admin-action-btn delete" data-id="${item.id}" data-action="delete" aria-label="Delete"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg></button>
             </div>
           </td>
         </tr>
       `).join('');
 
-      // Status change handlers
       tbody.querySelectorAll('select[data-id]').forEach(select => {
         select.addEventListener('change', async (e) => {
           const id = e.target.dataset.id;
@@ -248,7 +252,6 @@
         });
       });
 
-      // Action buttons
       tbody.querySelectorAll('.admin-action-btn').forEach(btn => {
         btn.addEventListener('click', async () => {
           const id = btn.dataset.id;
@@ -268,6 +271,17 @@
       });
     }
 
+    function formatDate(dateString) {
+      const date = new Date(dateString);
+      return date.toLocaleDateString('en-IN', {
+        day: '2-digit',
+        month: 'short',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    }
+
     async function loadDashboard() {
       try {
         const summary = await fetchJSON('/api/admin/summary');
@@ -276,18 +290,14 @@
         renderInquiries(items);
       } catch (error) {
         console.error('Dashboard load error:', error);
-        document.getElementById('inquiriesTable').innerHTML = '<tr><td colspan="7" style="text-align: center; padding: 40px; color: #EF4444;">' + error.message + '</td></tr>';
+        document.getElementById('inquiriesTable').innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 40px; color: #EF4444;">' + error.message + '</td></tr>';
       }
     }
 
     // Logout
     document.getElementById('logoutBtn').addEventListener('click', async () => {
-      try {
-        await fetch('/admin/logout', { method: 'POST' });
-        window.location.href = '/admin/login';
-      } catch (error) {
-        window.location.href = '/admin/login';
-      }
+      await fetch('/admin/logout', { method: 'POST', credentials: 'include' });
+      window.location.href = '/admin/login';
     });
 
     // Toast notifications
@@ -295,37 +305,18 @@
       const container = document.getElementById('toastContainer') || createToastContainer();
       const toast = document.createElement('div');
       toast.className = `toast ${type}`;
-      
       const icons = {
-        success: '<i class="ri-checkbox-circle-line toast-icon"></i>',
-        error: '<i class="ri-error-warning-line toast-icon"></i>',
-        warning: '<i class="ri-alert-line toast-icon"></i>',
-        info: '<i class="ri-information-line toast-icon"></i>'
+        success: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>',
+        error: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="21" y1="9" x2="15" y2="15"></line></svg>',
+        warning: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L22.14 3.86a2 2 0 0 0-1.71-3H3.86a2 2 0 0 0-1.71 3z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>',
+        info: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="12"></line></svg>'
       };
-
-      toast.innerHTML = `
-        ${icons[type] || icons.info}
-        <span class="toast-message">${message}</span>
-        <button class="toast-close" onclick="this.parentElement.remove()"><i class="ri-close-line"></i></button>
-      `;
-
+      toast.innerHTML = `${icons[type] || icons.info}<span class="toast-message">${message}</span><button class="toast-close" onclick="this.parentElement.remove()"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>`;
       container.appendChild(toast);
-
-      setTimeout(() => {
-        toast.style.animation = 'slideInRight 0.3s ease-out reverse';
-        setTimeout(() => toast.remove(), 300);
-      }, 5000);
+      setTimeout(() => { toast.style.animation = 'slideInRight 0.3s ease-out reverse'; setTimeout(() => toast.remove(), 300); }, 5000);
     }
+    function createToastContainer() { const c = document.createElement('div'); c.id = 'toastContainer'; c.className = 'toast-container'; document.body.appendChild(c); return c; }
 
-    function createToastContainer() {
-      const container = document.createElement('div');
-      container.id = 'toastContainer';
-      container.className = 'toast-container';
-      document.body.appendChild(container);
-      return container;
-    }
-
-    // Initialize
     loadDashboard();
   </script>
 </body>

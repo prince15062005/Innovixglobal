@@ -4,11 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Settings | INNOVIX GLOBAL Admin</title>
-  <link rel="icon" type="image/svg+xml" href="../images/innovix-logo-full-black.svg">
+  <link rel="icon" type="image/svg+xml" href="../images/innovix-logo-mark.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -17,24 +19,29 @@
       <div class="admin-sidebar-header">
         <a href="dashboard.html" class="admin-brand">
           <div class="admin-brand-icon">
-            <img src="../images/innovix-logo-full-black.svg" alt="INNOVIX GLOBAL Logo" style="width: 100%; height: 100%; object-fit: contain;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 13V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10"/>
+              <path d="M18 3a2 2 0 0 1 2 2v10"/>
+              <path d="M3 9h18"/>
+              <path d="M9 21V15"/>
+            </svg>
           </div>
           <span class="admin-brand-name">INNOVIX GLOBAL</span>
         </a>
       </div>
       <nav class="admin-nav" aria-label="Admin navigation">
-        <a href="dashboard.html" class="admin-nav-item"><i class="ri-dashboard-line"></i> Dashboard</a>
-        <a href="products.html" class="admin-nav-item"><i class="ri-grid-line"></i> Products</a>
-        <a href="categories.html" class="admin-nav-item"><i class="ri-folder-line"></i> Categories</a>
-        <a href="enquiries.html" class="admin-nav-item"><i class="ri-message-3-line"></i> Enquiries</a>
-        <a href="settings.html" class="admin-nav-item active"><i class="ri-settings-3-line"></i> Settings</a>
+        <a href="dashboard.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect></svg> Dashboard</a>
+        <a href="products.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h10"/><path d="M18 3a2 2 0 0 1 2 2v10"/><path d="M3 9h18"/><path d="M9 21V15"/></svg> Products</a>
+        <a href="categories.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path><circle cx="12" cy="7" r="4"></circle></svg> Categories</a>
+        <a href="enquiries.html" class="admin-nav-item"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg> Enquiries</a>
+        <a href="settings.html" class="admin-nav-item active"><svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-1.82.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33l-.06-.06a2 2 0 01-2.83 0M12 10a2 2 0 110 4 2 2 0 010-4z"></path></svg> Settings</a>
       </nav>
       <div class="admin-sidebar-footer">
         <div class="admin-user">
-          <div class="admin-user-avatar"><span id="adminInitials">SA</span></div>
+          <div class="admin-user-avatar"><span>SA</span></div>
           <div class="admin-user-info">
-            <div class="admin-user-name" id="adminName">Super Admin</div>
-            <div class="admin-user-role" id="adminRole">Super Admin</div>
+            <div class="admin-user-name">Super Admin</div>
+            <div class="admin-user-role">Super Admin</div>
           </div>
         </div>
       </div>
@@ -45,7 +52,7 @@
     <main class="admin-main">
       <header class="admin-header">
         <div style="display: flex; align-items: center; gap: 16px;">
-          <button class="mobile-menu-btn" id="sidebarToggle" aria-label="Toggle sidebar" style="display: none;"><i class="ri-menu-line"></i></button>
+          <button class="mobile-menu-btn" id="sidebarToggle" aria-label="Toggle sidebar" style="display: none;"><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
           <h1 class="admin-header-title">Settings</h1>
         </div>
       </header>
@@ -53,7 +60,7 @@
       <div class="admin-content">
         <div class="admin-page-header">
           <h1 class="admin-page-title">Website Settings</h1>
-          <div style="color: var(--color-neutral-muted);">Manage website configuration and content</div>
+          <p style="color: var(--color-neutral-muted);">Manage website configuration and content</p>
         </div>
 
         <div style="display: grid; gap: 32px;">
@@ -63,37 +70,37 @@
             <form id="companyForm" class="space-y-6">
               <div class="form-row">
                 <div class="form-group">
-                  <label for="companyName" class="form-label">Company Name</label>
+                  <label for="companyName" class="input-label">Company Name</label>
                   <input type="text" id="companyName" name="name" class="form-input" value="INNOVIX GLOBAL">
                 </div>
                 <div class="form-group">
-                  <label for="companyTagline" class="form-label">Tagline</label>
-                  <input type="text" id="companyTagline" name="tagline" class="form-input" value="THE STRUCTURE OF STYLE">
+                  <label for="companyTagline" class="input-label">Tagline</label>
+                  <input type="text" id="companyTagline" name="tagline" class="form-input" value="Architectural hardware">
                 </div>
               </div>
               <div class="form-group">
-                <label for="companyEmail" class="form-label">Email</label>
+                <label for="companyEmail" class="input-label">Email</label>
                 <input type="email" id="companyEmail" name="email" class="form-input" value="innovixxglobal@gmail.com">
               </div>
               <div class="form-row">
                 <div class="form-group">
-                  <label for="companyPhone1" class="form-label">Phone 1</label>
+                  <label for="companyPhone1" class="input-label">Phone 1</label>
                   <input type="tel" id="companyPhone1" name="phone1" class="form-input" value="+91 91061 84146">
                 </div>
                 <div class="form-group">
-                  <label for="companyPhone2" class="form-label">Phone 2</label>
+                  <label for="companyPhone2" class="input-label">Phone 2</label>
                   <input type="tel" id="companyPhone2" name="phone2" class="form-input" value="+91 82382 82481">
                 </div>
               </div>
               <div class="form-group">
-                <label for="companyAddress" class="form-label">Address</label>
-                <textarea id="companyAddress" name="address" class="form-textarea" rows="3">"Matel", Brahmaniyapara-19, Near Govindbag Vegetable Market, Pedak Road, Rajkot-360003, Gujarat, India</textarea>
+                <label for="companyAddress" class="input-label">Address</label>
+                <textarea id="companyAddress" name="address" class="textarea-field" rows="3">"Matel", Brahmaniyapara-19, Near Govindbag Vegetable Market, Pedak Road, Rajkot-360003, Gujarat, India</textarea>
               </div>
               <div class="form-group">
-                <label for="companyWhatsApp" class="form-label">WhatsApp Number</label>
-                <input type="tel" id="companyWhatsApp" name="whatsapp" class="form-input" value="919106184146" placeholder="91XXXXXXXXXX">
+                <label for="companyWhatsApp" class="input-label">WhatsApp Number</label>
+                <input type="tel" id="companyWhatsApp" name="whatsapp" class="input-field" value="919106184146" placeholder="91XXXXXXXXXX">
               </div>
-              <button type="submit" class="btn btn-primary">Save Company Info</button>
+              <button type="submit" class="btn-primary">Save Company Info</button>
             </form>
           </section>
 
@@ -102,24 +109,24 @@
             <h2 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 24px;">Hero Section</h2>
             <form id="heroForm" class="space-y-6">
               <div class="form-group">
-                <label for="heroHeadline" class="form-label">Headline</label>
+                <label for="heroHeadline" class="input-label">Headline</label>
                 <input type="text" id="heroHeadline" name="headline" class="form-input" value="Mastercrafting Premium Architectural Door Hardware">
               </div>
               <div class="form-group">
-                <label for="heroSubheading" class="form-label">Subheading</label>
-                <textarea id="heroSubheading" name="subheading" class="form-textarea" rows="3">INNOVIX GLOBAL presents its 2026 Collection — precision-forged Mortise Handles, Grand Pull Handles, and premium architectural hardware engineered in Rajkot, India.</textarea>
+                <label for="heroSubheading" class="input-label">Subheading</label>
+                <textarea id="heroSubheading" name="subheading" class="textarea-field" rows="3">INNOVIX GLOBAL presents its 2026 Collection — precision-forged Mortise Handles, Grand Pull Handles, and premium architectural hardware engineered in Rajkot, India.</textarea>
               </div>
               <div class="form-row">
                 <div class="form-group">
-                  <label for="heroPrimaryCta" class="form-label">Primary CTA Text</label>
+                  <label for="heroPrimaryCta" class="input-label">Primary CTA Text</label>
                   <input type="text" id="heroPrimaryCta" name="primaryCta" class="form-input" value="Explore Collection">
                 </div>
                 <div class="form-group">
-                  <label for="heroSecondaryCta" class="form-label">Secondary CTA Text</label>
+                  <label for="heroSecondaryCta" class="input-label">Secondary CTA Text</label>
                   <input type="text" id="heroSecondaryCta" name="secondaryCta" class="form-input" value="Request a Quote">
                 </div>
               </div>
-              <button type="submit" class="btn btn-primary">Save Hero Settings</button>
+              <button type="submit" class="btn-primary">Save Hero Settings</button>
             </form>
           </section>
 
@@ -128,18 +135,18 @@
             <h2 style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 24px;">SEO Settings</h2>
             <form id="seoForm" class="space-y-6">
               <div class="form-group">
-                <label for="seoTitle" class="form-label">Site Title</label>
+                <label for="seoTitle" class="input-label">Site Title</label>
                 <input type="text" id="seoTitle" name="title" class="form-input" value="INNOVIX GLOBAL | Architectural Hardware">
               </div>
               <div class="form-group">
-                <label for="seoDescription" class="form-label">Meta Description</label>
-                <textarea id="seoDescription" name="description" class="form-textarea" rows="3">Premium architectural hardware and designer handles for residential and commercial applications in India.</textarea>
+                <label for="seoDescription" class="input-label">Meta Description</label>
+                <textarea id="seoDescription" name="description" class="textarea-field" rows="3">Premium architectural hardware and designer handles for residential and commercial applications in India.</textarea>
               </div>
               <div class="form-group">
-                <label for="seoCanonical" class="form-label">Canonical URL</label>
+                <label for="seoCanonical" class="input-label">Canonical URL</label>
                 <input type="url" id="seoCanonical" name="canonical" class="form-input" value="https://www.innovixglobal.in/">
               </div>
-              <button type="submit" class="btn btn-primary">Save SEO Settings</button>
+              <button type="submit" class="btn-primary">Save SEO Settings</button>
             </form>
           </section>
 
@@ -149,23 +156,23 @@
             <form id="adminProfileForm" class="space-y-6">
               <div class="form-row">
                 <div class="form-group">
-                  <label for="adminName" class="form-label">Name</label>
+                  <label for="adminName" class="input-label">Name</label>
                   <input type="text" id="adminName" name="name" class="form-input" value="Super Admin">
                 </div>
                 <div class="form-group">
-                  <label for="adminEmail" class="form-label">Email</label>
+                  <label for="adminEmail" class="input-label">Email</label>
                   <input type="email" id="adminEmail" name="email" class="form-input" value="admin@innovixglobal.in">
                 </div>
               </div>
               <div class="form-group">
-                <label class="form-label">Change Password</label>
+                <label class="input-label">Change Password</label>
                 <div style="display: grid; gap: 16px;">
                   <input type="password" id="currentPassword" class="form-input" placeholder="Current password">
                   <input type="password" id="newPassword" class="form-input" placeholder="New password">
                   <input type="password" id="confirmPassword" class="form-input" placeholder="Confirm new password">
                 </div>
               </div>
-              <button type="submit" class="btn btn-primary">Update Profile</button>
+              <button type="submit" class="btn-primary">Update Profile</button>
             </form>
           </section>
         </div>
@@ -208,8 +215,8 @@
       const container = document.getElementById('toastContainer') || createToastContainer();
       const toast = document.createElement('div');
       toast.className = `toast ${type}`;
-      const icons = { success: '<i class="ri-checkbox-circle-line toast-icon"></i>', error: '<i class="ri-error-warning-line toast-icon"></i>', warning: '<i class="ri-alert-line toast-icon"></i>', info: '<i class="ri-information-line toast-icon"></i>' };
-      toast.innerHTML = `${icons[type] || icons.info}<span class="toast-message">${message}</span><button class="toast-close" onclick="this.parentElement.remove()"><i class="ri-close-line"></i></button>`;
+      const icons = { success: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>', error: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="21" y1="9" x2="15" y2="15"></line></svg>', warning: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L22.14 3.86a2 2 0 0 0 1.71-3H3.86a2 2 0 0 0-1.71-3z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>', info: '<svg class="toast-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="12"></line></svg>' };
+      toast.innerHTML = `${icons[type] || icons.info}<span class="toast-message">${message}</span><button class="toast-close" onclick="this.parentElement.remove()"><svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>`;
       container.appendChild(toast);
       setTimeout(() => { toast.style.animation = 'slideInRight 0.3s ease-out reverse'; setTimeout(() => toast.remove(), 300); }, 5000);
     }
@@ -221,7 +228,7 @@
         const site = await fetchJSON('/api/admin/settings');
         if (site.company) {
           document.getElementById('companyName').value = site.company.name || '';
-          document.getElementById('companyTagline').value = site.company.brand || '';
+          document.getElementById('companyTagline').value = site.company.tagline || '';
           document.getElementById('companyEmail').value = site.company.email || '';
           document.getElementById('companyPhone1').value = site.company.contacts?.[0]?.phone || '';
           document.getElementById('companyPhone2').value = site.company.contacts?.[1]?.phone || '';
@@ -255,7 +262,7 @@
       e.preventDefault();
       const btn = e.target.querySelector('button[type="submit"]');
       const original = btn.innerHTML;
-      btn.disabled = true; btn.innerHTML = '<i class="ri-loader-4-line" style="animation: spin 1s linear infinite;"></i> Saving...';
+      btn.disabled = true; btn.innerHTML = '<svg class="w-5 h-5 mr-2 animate-spin" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg> Saving...';
       try {
         const payload = {
           company: {
@@ -280,7 +287,7 @@
       e.preventDefault();
       const btn = e.target.querySelector('button[type="submit"]');
       const original = btn.innerHTML;
-      btn.disabled = true; btn.innerHTML = '<i class="ri-loader-4-line" style="animation: spin 1s linear infinite;"></i> Saving...';
+      btn.disabled = true; btn.innerHTML = '<svg class="w-5 h-5 mr-2 animate-spin" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg> Saving...';
       try {
         await fetchJSON('/api/admin/settings', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ hero: { headline: document.getElementById('heroHeadline').value, subheading: document.getElementById('heroSubheading').value, primaryCta: document.getElementById('heroPrimaryCta').value, secondaryCta: document.getElementById('heroSecondaryCta').value } }) });
         showToast('Hero settings saved', 'success');
@@ -292,7 +299,7 @@
       e.preventDefault();
       const btn = e.target.querySelector('button[type="submit"]');
       const original = btn.innerHTML;
-      btn.disabled = true; btn.innerHTML = '<i class="ri-loader-4-line" style="animation: spin 1s linear infinite;"></i> Saving...';
+      btn.disabled = true; btn.innerHTML = '<svg class="w-5 h-5 mr-2 animate-spin" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg> Saving...';
       try {
         await fetchJSON('/api/admin/settings', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ seo: { title: document.getElementById('seoTitle').value, description: document.getElementById('seoDescription').value, canonical: document.getElementById('seoCanonical').value } }) });
         showToast('SEO settings saved', 'success');
@@ -312,7 +319,7 @@
         if (newPass.length < 8) { showToast('Password must be at least 8 characters', 'error'); return; }
       }
       
-      btn.disabled = true; btn.innerHTML = '<i class="ri-loader-4-line" style="animation: spin 1s linear infinite;"></i> Saving...';
+      btn.disabled = true; btn.innerHTML = '<svg class="w-5 h-5 mr-2 animate-spin" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"/></svg> Saving...';
       try {
         const payload = { name: document.getElementById('adminName').value, email: document.getElementById('adminEmail').value };
         if (newPass) payload.password = newPass;
@@ -327,7 +334,7 @@
 
     // Logout
     document.getElementById('logoutBtn').addEventListener('click', async () => {
-      await fetch('/admin/logout', { method: 'POST' });
+      await fetch('/admin/logout', { method: 'POST', credentials: 'include' });
       window.location.href = '/admin/login';
     });
 

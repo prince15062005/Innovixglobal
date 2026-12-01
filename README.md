@@ -1,120 +1,125 @@
 # INNOVIX GLOBAL - Architectural Hardware Website
 
-A premium corporate website and interactive product catalogue for INNOVIX GLOBAL, manufacturers of luxury architectural hardware including Main Door Handles and Mortise Handles.
+A premium corporate website and interactive architectural hardware product catalogue for INNOVIX GLOBAL.
 
 ## Features
 
-- **Premium Design**: Black/charcoal backgrounds with champagne gold accents
-- **Product Catalogue**: 41 products (19 Main Door Handles + 22 Mortise Handles)
-- **Product Detail Pages**: Dynamic pages with image galleries, specifications, and enquiry forms
-- **Admin Dashboard**: Secure management for products, categories, enquiries, and settings
-- **Responsive**: Works perfectly on desktop, tablet, and mobile
+- **Premium Design**: Black/charcoal backgrounds with champagne gold accents, elegant typography, cinematic animations
+- **Complete Product Catalogue**: 41 products (19 Main Door Handles + 22 Mortise Handles) with full specifications
+- **Product Detail Pages**: Image galleries, specifications, enquiry forms, WhatsApp integration
+- **Admin Dashboard**: Secure authentication, product/category/enquiry management
+- **Responsive**: Desktop, tablet, mobile optimized
 - **SEO Optimized**: Meta tags, structured data, sitemap, robots.txt
-- **Security**: Helmet.js, rate limiting, secure sessions, bcrypt password hashing
+- **Security**: Helmet.js CSP, rate limiting, secure sessions, bcrypt passwords
 
 ## Tech Stack
 
+- **Frontend**: Vanilla HTML/CSS/JS with GSAP animations, Lenis smooth scroll
 - **Backend**: Node.js + Express.js
-- **Frontend**: Vanilla HTML/CSS/JS with modern design system
 - **Database**: JSON file-based (easily migratable to MongoDB)
-- **Authentication**: Session-based with bcrypt
-- **Styling**: Custom CSS with CSS variables and design tokens
+- **Auth**: Session-based with bcrypt password hashing
+- **Styling**: Custom CSS with Tailwind-inspired design system
 
 ## Project Structure
 
 ```
 innovix-global/
-├── public/                 # Static frontend files
-│   ├── index.html          # Home page
-│   ├── about.html          # About Us page
-│   ├── products.html       # Product catalogue
-│   ├── product-detail.html # Dynamic product detail
-│   ├── how-to-clean.html   # Cleaning instructions
-│   ├── contact.html        # Contact/enquiry page
+├── public/                     # Frontend static files
+│   ├── index.html              # Homepage
+│   ├── about.html              # About page
+│   ├── products.html           # Product catalogue
+│   ├── product-detail.html     # Dynamic product detail
+│   ├── how-to-clean.html       # Care guide
+│   ├── contact.html            # Contact/enquiry page
+│   ├── services.html           # Services page
+│   ├── manufacturing.html      # Quality page
+│   ├── dealership.html         # Dealer application
+│   ├── privacy-policy.html     # Legal
+│   ├── terms-and-conditions.html # Legal
+│   ├── 404.html                # Custom 404
 │   ├── css/
-│   │   └── style.css       # Complete design system
+│   │   └── style.css           # Complete design system
 │   ├── js/
-│   │   └── main.js         # Frontend JavaScript
-│   ├── images/             # Product images
-│   ├── admin/              # Admin panel
+│   │   └── main.js             # Frontend JavaScript
+│   ├── images/                 # Product images
+│   ├── admin/                  # Admin panel
 │   │   ├── login.html
 │   │   ├── dashboard.html
 │   │   ├── products.html
 │   │   ├── categories.html
-│   │   ├── enquiries.html
-│   │   └── settings.html
+      │   ├── enquiries.html
+      │   └── settings.html
 │   ├── robots.txt
 │   └── sitemap.xml
-├── data/                   # JSON database
-│   ├── products.json       # 41 products from brochure
-│   ├── categories.json     # Product categories
-│   ├── site.json           # Site settings
-│   ├── inquiries.json      # Customer enquiries
-│   └── user-store.json     # Admin users
-├── server.js               # Express server with all APIs
+├── data/                       # JSON database
+│   ├── products.json           # 41 products
+│   ├── categories.json         # 2 categories
+│   ├── site.json               # Site settings
+│   ├── inquiries.json          # Customer enquiries
+│   └── user-store.json         # Admin users
+├── server.js                   # Express server with all APIs
 ├── package.json
-└── .env                    # Environment variables
+└── .env.example
 ```
 
 ## Installation (macOS)
 
 ### Prerequisites
-
 - Node.js 18+ 
 - npm 9+
 
 ### Steps
 
-1. **Clone/Navigate to project**
-   ```bash
-   cd /path/to/innovix-global
-   ```
+```bash
+# 1. Navigate to project
+cd /path/to/innovix-global
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+# 2. Install dependencies
+npm install
 
-3. **Configure environment**
-   ```bash
-   cp .env.example .env
-   # Edit .env with your settings
-   ```
+# 3. Configure environment
+cp .env.example .env
+# Edit .env with your settings
 
-4. **Start development server**
-   ```bash
-   npm run dev
-   ```
+# 4. Start development server
+npm run dev
 
-5. **Access the website**
-   - Frontend: http://localhost:3000
-   - Admin: http://localhost:3000/admin/login
-   - Default admin: admin@innovixglobal.in / ChangeMe123!
+# 5. Access website
+# Frontend: http://localhost:3000
+# Admin: http://localhost:3000/admin/login
+# Default admin: admin@innovixglobal.in / ChangeMe123!
+```
 
 ## Environment Variables
 
-Create a `.env` file:
+Create `.env` file:
 
 ```env
+# Server Configuration
 PORT=3000
 HOST=0.0.0.0
 NODE_ENV=development
-SESSION_SECRET=your-super-secret-session-key-change-in-production
+
+# Session Security (CHANGE IN PRODUCTION!)
+SESSION_SECRET=your-super-secret-session-key-min-32-chars-change-in-production
 SESSION_SECURE=false
+
+# Admin Account (CHANGE IN PRODUCTION!)
 ADMIN_EMAIL=admin@innovixglobal.in
-ADMIN_PASSWORD=YourSecurePassword123!
+ADMIN_PASSWORD=ChangeMe123!
+
+# Database (for future MongoDB migration)
+# MONGODB_URI=mongodb://localhost:27017/innovix-global
 ```
 
 ## Production Deployment
 
 ### 1. Build for Production
-
 ```bash
 NODE_ENV=production npm start
 ```
 
 ### 2. Process Manager (PM2)
-
 ```bash
 npm install -g pm2
 pm2 start server.js --name innovix-global
@@ -123,7 +128,6 @@ pm2 save
 ```
 
 ### 3. Reverse Proxy (Nginx)
-
 ```nginx
 server {
     listen 80;
@@ -153,68 +157,32 @@ server {
 ```
 
 ### 4. SSL Certificate (Let's Encrypt)
-
 ```bash
 sudo certbot --nginx -d www.innovixglobal.in -d innovixglobal.in
 ```
 
-## Admin Panel Guide
-
-### Access
-- URL: `/admin/login`
-- Default credentials (change immediately):
-  - Email: admin@innovixglobal.in
-  - Password: ChangeMe123!
-
-### Dashboard
-- Overview statistics
-- Recent enquiries with quick status updates
-
-### Products Management
-- Add/Edit/Delete products
-- Search and filter by category, status
-- Manage finishes, sizes, materials
-- Featured product toggle
-
-### Categories Management
-- Manage product categories
-- SEO-friendly slugs
-
-### Enquiries Management
-- View all customer enquiries
-- Filter by status, search
-- Update status: New → Pending → Contacted → Completed
-- View full enquiry details
-
-### Settings
-- Company information
-- Hero section content
-- SEO settings (title, description, canonical)
-- Admin profile & password
-
 ## API Endpoints
 
 ### Public
-- `GET /api/products` - List products (with filters)
-- `GET /api/products?id=IGPH-211` - Single product
-- `GET /api/site` - Site settings
-- `POST /api/contact` - Contact form
-- `POST /api/quote` - Quote request
-- `POST /api/dealership` - Dealership application
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/products` | GET | List products (with filters) |
+| `/api/products?id=IGPH-211` | GET | Single product |
+| `/api/site` | GET | Site settings |
+| `/api/contact` | POST | Contact form |
+| `/api/quote` | POST | Quote request |
+| `/api/dealership` | POST | Dealer application |
 
 ### Admin (require authentication)
-- `GET /api/admin/summary` - Dashboard stats
-- `GET /api/admin/products` - All products
-- `POST /api/admin/products` - Create product
-- `PUT /api/admin/products/:id` - Update product
-- `DELETE /api/admin/products/:id` - Delete product
-- `GET /api/admin/categories` - All categories
-- `POST/PUT/DELETE /api/admin/categories` - Category CRUD
-- `GET /api/admin/enquiries` - All enquiries
-- `PATCH /api/admin/enquiries/:id` - Update status
-- `DELETE /api/admin/enquiries/:id` - Delete enquiry
-- `GET /api/admin/settings` - Get settings
-- `POST /api/admin/settings` - Update settings
+| Endpoint | Method | Description |
+|----------|--------|-------------|
+| `/api/admin/summary` | GET | Dashboard stats |
+| `/api/admin/products` | GET/POST | Product CRUD |
+| `/api/admin/categories` | GET/POST | Category CRUD |
+| `/api/admin/enquiries` | GET | All enquiries |
+| `/api/admin/enquiries/:id` | PATCH/DELETE | Update/delete |
+| `/api/admin/settings` | GET/POST | Site settings |
+| `/api/admin/profile` | GET/PUT | Admin profile |
 
 ## Product Data Structure
 
@@ -238,17 +206,31 @@ sudo certbot --nginx -d www.innovixglobal.in -d innovixglobal.in
 }
 ```
 
+## Admin Panel Guide
+
+### Access
+- URL: `/admin/login`
+- Default: admin@innovixglobal.in / ChangeMe123!
+- **Change password immediately in production!**
+
+### Features
+- **Dashboard**: Overview stats, recent enquiries
+- **Products**: Full CRUD with image, finishes, sizes, materials
+- **Categories**: Manage product categories
+- **Enquiries**: View, update status, delete
+- **Settings**: Company info, hero content, SEO, admin profile
+
 ## Customization
 
 ### Colors (CSS Variables in style.css)
 ```css
 :root {
-  --color-primary: #05050A;      /* Primary black */
-  --color-secondary: #17171D;    /* Secondary charcoal */
-  --color-gold: #C5A15A;         /* Champagne gold */
-  --color-gold-light: #E5C98D;   /* Light gold */
-  --color-white: #FFFFFF;
-  --color-neutral: #D5D0C7;
+  --deep-black: #050505;
+  --charcoal: #111111;
+  --champagne-gold: #C5A15A;
+  --metallic-gold: #D6B56F;
+  --warm-ivory: #F5F1E9;
+  --white: #FFFFFF;
 }
 ```
 
@@ -268,6 +250,7 @@ sudo certbot --nginx -d www.innovixglobal.in -d innovixglobal.in
 - Minified CSS/JS in production
 - Proper caching headers
 - Lazy loading for images
+- Code splitting ready
 
 ## Security
 
@@ -275,8 +258,8 @@ sudo certbot --nginx -d www.innovixglobal.in -d innovixglobal.in
 - Rate limiting (60 req/min public, 8/15min auth)
 - Secure session cookies (HttpOnly, SameSite)
 - bcrypt password hashing (10 rounds)
-- Input validation and sanitization
 - CSP headers configured
+- Input validation and sanitization
 
 ## Browser Support
 
@@ -296,4 +279,4 @@ For technical support or customization requests, contact the development team.
 ---
 
 **INNOVIX GLOBAL** - THE STRUCTURE OF STYLE
-Premium Architectural Hardware since 2024
+Premium Architectural Hardware since 2026
